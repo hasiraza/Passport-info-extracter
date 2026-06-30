@@ -29,6 +29,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from .models import PassportData, UploadResponse
 from .parser import parse_passport
 from .pdf_generator import generate_passport_pdf
+from validators import validate_dates,validate_name
 
 # --------------------------------------------------------------------------
 # App setup
